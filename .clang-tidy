@@ -1,5 +1,7 @@
 # Shared clang-tidy baseline for dd-trace-cpp, httpd-datadog, and nginx-datadog.
 # Keep this file in sync across those repositories.
+# Local divergence: modernize-concat-nested-namespaces is enabled here only.
+# doc/conventions.md asks for C++17 nested namespaces.
 Checks: >
   -*,
   -clang-diagnostic-deprecated-declarations,
@@ -18,6 +20,7 @@ Checks: >
   bugprone-unused-raii,
   bugprone-virtual-near-miss,
   misc-unused-using-decls,
+  modernize-concat-nested-namespaces,
   readability-braces-around-statements,
   readability-delete-null-pointer,
   readability-redundant-control-flow,
